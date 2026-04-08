@@ -18,7 +18,7 @@ Welcome to the f1sch client documentation. This mod is a client-side Fabric mod 
 
 ### Server
 - [Server Addon](ServerAddon.md) - Server-side addon setup (Fabric mod or datapack)
-- [Item IDs](ItemIDs.md) - All 1706 datapack item trigger codes
+- [Item IDs](item-ID's.md) - All 1706 datapack item trigger codes
 
 ---
 
